@@ -1,1 +1,1 @@
-Welcome to the redstonetools-mod wiki!
+Join [our discord](https://discord.gg/nXWmrAsJQ8)!

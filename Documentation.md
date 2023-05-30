@@ -132,7 +132,7 @@ Minimizes your selection by removing surrounding layers consisting of only air. 
 <br>
 
 ### `//read [offset=2] [onBlock=redstone_lamp[lit=true]] [toBase=10] [reverseBits=false]`
-Interprets your selection as a binary number and outputs it.
+Interprets your selection as a binary number and outputs it. First position is the MSB.
 
 #### **offset**
 The offset between tested blocks, defaults to 2.

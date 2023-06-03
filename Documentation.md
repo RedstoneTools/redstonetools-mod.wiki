@@ -64,17 +64,14 @@ The name of the macro to run.
 
 <br>
 
-### `/base <number> <fromBase> <toBase>`
+### `/base <number> <toBase>`
 Converts a number to a different base and outputs it.
 
 #### **number**
-The number to convert.
-
-#### **fromBase**
-The base `number` is in.
+The number to convert, e.g. 0b1001, 0xffe2, 0o25, 0d123 or 123.
 
 #### **toBase**
-The base to convert `number` to.
+The base to convert `number` to, e.g. decimal, hexadecimal, 5, etc.
 
 <br>
 
@@ -97,7 +94,7 @@ Automatically places redstone dust on colored blocks such as wool and glass that
 <br>
 
 ## WorldEdit Extensions
-### `//colorcode <color> [onlyColor]`
+### `//colorcode <color> [onlyColor=all]`
 Converts all colored blocks such as wool and glass in your selection to the given color.
 
 #### **color**
@@ -131,7 +128,7 @@ Force updates all blocks in your selection.
 Minimizes your selection by removing surrounding layers consisting of only air. Note that this might not work with some selection visualisers like //drawsel.
 <br>
 
-### `//read [offset=2] [onBlock=redstone_lamp[lit=true]] [toBase=10] [reverseBits=false]`
+### `//read [offset=2] [onBlock=redstone_lamp[lit=true]] [toBase=decimal] [reverseBits=false]`
 Interprets your selection as a binary number and outputs it. First position is the MSB.
 
 #### **offset**
@@ -141,7 +138,7 @@ The offset between tested blocks, defaults to 2.
 The block that represents a 1 bit, defaults to redstone_lamp[lit=true] (a lit redstone lamp).
 
 #### **toBase**
-The base to output the value of the binary number in, defaults to 10.
+The base to output the value of the binary number in, defaults to decimal.
 
 #### **reverseBits**
 Whether the bits are in reverse, defaults to false.

@@ -10,6 +10,9 @@ If you would like to work on this project by fixing bugs or adding features plea
 # Code Principles
 While contributing to the project, we encourage all contributors to follow good coding practices and principles to ensure the maintainability and readability of the codebase. Some of the principles that we recommend following are SOLID principles, YAGNI (You Ain't Gonna Need It), KISS (Keep It Simple, Stupid), and DRY (Don't Repeat Yourself). By adhering to these principles, we can ensure that the project codebase remains clean and easy to maintain.
 
+# Style Guide
+To make sure all code stays consistent and easy to maintain all contributions should follow our style guide (a modification of Google's Java Style Guide), you can find it [here](https://github.com/RedstoneTools/redstonetools-mod/wiki/Style-Guide).
+
 <br>
 
 If you have any questions or feedback, please reach out to us on Discord (link in the README).

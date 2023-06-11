@@ -108,10 +108,6 @@ The package statement is not line-wrapped. The [column limit](#column-limit-100)
 
 ## Import statements
 
-### No wildcard imports
-
-Wildcard imports, static or otherwise, are not used.
-
 ### No line-wrapping
 
 Import statements are not line-wrapped. The [column limit](#column-limit-100) does not apply to import statements.

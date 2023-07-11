@@ -1,8 +1,3 @@
-# Telemetry
-When you launch Minecraft with Redstone Tools loaded for the first time you'll be asked whether you want to enable telemetry or not. Telemetry allows us mod developers to improve the quality of the mod and find and solve issues faster, absolutely no personal data is sent to our servers or stored anywhere so please consider enabling it.
-
-<br>
-
 # Macros
 One of Redstone Tools' biggest features is the macro system it adds. The macro system allows users to increase their productivity by removing the need to type commands into the chat and instead lets the user press a key to run a single or multiple commands (macros can also be triggered using a command, they don't require keybinds). Below is a guide on how to get started using macros.
 
@@ -40,8 +35,11 @@ Gives you an exact copy of the block you're looking at including it's NBT data.
 
 <br>
 
-### `/glass`
-Gives you a glass version of the block you're looking at, or, if you're looking at a glass block, a wool version.
+### `/colored <blockType>`
+Gives you a block of the specified type with the color of the block you're looking at.
+
+#### **blockType**
+The block type.
 
 <br>
 
@@ -75,11 +73,19 @@ The base to convert `number` to, e.g. decimal, hexadecimal, 5, etc.
 
 <br>
 
-### `/ss [signalStrength=15]`
-Gives you a barrel that outputs the specified signal strength.
+### `/ssb [signalStrength=15] [block=auto]`
+Gives you a container that outputs the specified signal strength.
 
 #### **signalStrength**
 The signal strength the barrel should output, defaults to 15.
+
+#### **block**
+The container type to give you, defaults to auto meaning it'll be a barrel or command block for overloaded ss.
+
+<br>
+
+### `/itembind`
+Binds the next command you run to the item you're holding.
 
 <br>
 
@@ -90,6 +96,11 @@ Lets you place blocks in the air if there is no block in reach.
 
 ### `/autodust`
 Automatically places redstone dust on colored blocks such as wool and glass that you place.
+
+<br>
+
+### `/bigdust`
+Makes the redstone dust hitboxes bigger.
 
 <br>
 

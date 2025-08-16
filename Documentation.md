@@ -3,7 +3,7 @@ One of Redstone Tools' biggest features is the macro system it adds. The macro s
 
 ## The Macro Menu
 To add, edit, delete, disable/enable or simply inspect macros you have to open the macro menu, open the main menu (or the escape menu), and go to `Options... -> Controls... -> Macros...`, or simply run `/edit-macros`. Once you're in the macro menu you'll be able to:
-- Edit macros by clicking the `Edit` button` next to the macro you want to edit.
+- Edit macros by clicking the `Edit` button next to the macro you want to edit.
 - Delete macros by clicking the `Remove` button to the macro you want to delete.
 - Create a new macro by pressing the `Add macro` button.
 
@@ -29,7 +29,7 @@ Gives you an exact copy of the block you're looking at including it's NBT data.
 
 <br>
 
-### `/colored <blockType=wool>`
+### `/colored [<blockType=wool>]`
 Gives you a block of the specified type with the color of the block you're looking at.
 
 #### **blockType**
@@ -37,7 +37,7 @@ The block type.
 
 <br>
 
-### `/quicktp [distance=50.0] [includeFluids=false]`
+### `/quicktp [<distance=50.0>] [<includeFluids=false>]`
 Teleports you `distance` blocks in the direction you're looking or to the block you are looking at if it's closer.
 
 #### **distance**
@@ -67,7 +67,7 @@ The base to convert `number` to, e.g. 10.
 
 <br>
 
-### `/ssb [signalStrength=15] [block=auto]`
+### `/ssb [<signalStrength=15>] [<block=auto>]`
 Gives you a container that outputs the specified signal strength.
 
 #### **signalStrength**
@@ -83,7 +83,7 @@ Binds the next command you run to the item you're holding.
 
 <br>
 
-### `/reach [distance]`
+### `/reach <distance>`
 Changes your default reach.
 
 #### **distance**
@@ -91,8 +91,8 @@ The distance in blocks to reach.
 
 <br>
 
-### `/g [item] [count]`
-Shorthand for the vanilla /give.
+### `/g <item> <count>`
+Shorthand for the vanilla /give @s.
 
 #### **item**
 The item to give.
@@ -103,7 +103,7 @@ The amount to give.
 <br>
 
 ## Toggles
-### `/airplace [showOutline=true]`
+### `/airplace [<showOutline=true>]`
 Lets you place blocks in the air if there is no block in reach.
 
 #### **showOutline**
@@ -116,7 +116,7 @@ Automatically places redstone dust on colored blocks such as wool and glass that
 
 <br>
 
-### `/bigdust [heightInPixels=5]`
+### `/bigdust [<heightInPixels=3>]`
 Makes the redstone dust hitboxes bigger.
 
 #### **heightInPixels**
@@ -135,7 +135,7 @@ When toggled, automatically places rotatable blocks backwards.
 <br>
 
 ## WorldEdit Extensions
-### `//colorcode <color> [onlyColor=all]`
+### `//colorcode <color> [<onlyColor=all>]`
 Converts all colored blocks such as wool and glass in your selection to the given color.
 
 #### **color**
@@ -146,7 +146,7 @@ If set will only color the blocks with this color. For example, if `onlyColor` i
 
 <br>
 
-### `//rstack [count=1] [direction=me] [offset=2]`
+### `//rstack [<count=1>] [<direction=me>] [<offset=2>]`
 Stacks your selection with a custom distance.
 
 #### **count**
@@ -164,7 +164,7 @@ The offset between copies, defaults to 2.
 Minimizes your selection by removing surrounding layers consisting of only air. Note that this might not work with some selection visualisers like //drawsel.
 <br>
 
-### `//read [offset=2] [onBlock=redstone_lamp[lit=true]] [toBase=decimal] [reverseBits=false]`
+### `//read [<offset=2>] [<onBlock=redstone_lamp[lit=true]>] [<toBase=10>] [<reverseBits=false>]`
 Interprets your selection as a binary number and outputs it. First position is the MSB.
 
 #### **offset**

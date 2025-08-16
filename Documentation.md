@@ -160,11 +160,6 @@ The offset between copies, defaults to 2.
 
 <br>
 
-### `//update`
-Force updates all blocks in your selection.
-
-<br>
-
 ### `//minsel`
 Minimizes your selection by removing surrounding layers consisting of only air. Note that this might not work with some selection visualisers like //drawsel.
 <br>

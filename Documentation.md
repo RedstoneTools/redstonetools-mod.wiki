@@ -3,13 +3,12 @@ One of Redstone Tools' biggest features is the macro system it adds. The macro s
 
 ## The Macro Menu
 To add, edit, delete, disable/enable or simply inspect macros you have to open the macro menu, to do this open the main menu (or the escape menu), and go to `Options... -> Controls... -> Macros...`. Once you're in the macro menu you'll be able to:
-- Edit macros by clicking the pencil icon next to the macro you want to edit.
-- Delete macros by clicking the red X next to the macro you want to delete.
-- Disable/enable macros by unchecking/checking the box next to the macro you want to disable/enable.
-- Create a new macro by pressing the `Create new...` button.
+- Edit macros by clicking the `Edit` button` next to the macro you want to edit.
+- Delete macros by clicking the `Remove` button to the macro you want to delete.
+- Create a new macro by pressing the `Add macro` button.
 
 ## The Macro Edit Screen
-Once you're editing a macro you'll have the option to change its name, keybind, and commands. Note that changes won't be saved until you click `Done`, to discard changes you can click `Cancel` or press escape.
+Once you're editing a macro you'll have the option to change its name, keybind, and commands. You can also use advanced keybind settings by clicking its icon next the hotkey.
 
 <br>
 
@@ -18,11 +17,6 @@ Redstone Tools adds gamerules to help users configure their worlds just the way 
 
 ### `doContainerDrops`
 Whether or not containers should drop their items when they're broken, defaults to true.
-
-<br>
-
-### `doBlockUpdatesAfterEdit`
-When enabled, force updates all blocks in your selection after a WorldEdit action such as //paste, //set, etc., defaults to false.
 
 <br>
 
@@ -35,7 +29,7 @@ Gives you an exact copy of the block you're looking at including it's NBT data.
 
 <br>
 
-### `/colored <blockType>`
+### `/colored <blockType=wool>`
 Gives you a block of the specified type with the color of the block you're looking at.
 
 #### **blockType**
@@ -69,7 +63,7 @@ Converts a number to a different base and outputs it.
 The number to convert, e.g. 0b1001, 0xffe2, 0o25, 0d123 or 123.
 
 #### **toBase**
-The base to convert `number` to, e.g. decimal, hexadecimal, 5, etc.
+The base to convert `number` to, e.g. 10.
 
 <br>
 
@@ -89,8 +83,11 @@ Binds the next command you run to the item you're holding.
 
 <br>
 
-### `/airplace`
+### `/airplace [showOutline=true]`
 Lets you place blocks in the air if there is no block in reach.
+
+#### **showOutline**
+Whether or not the block outline should be shown, defaults to true.
 
 <br>
 
@@ -99,8 +96,11 @@ Automatically places redstone dust on colored blocks such as wool and glass that
 
 <br>
 
-### `/bigdust`
+### `/bigdust [heightInPixels=5]`
 Makes the redstone dust hitboxes bigger.
+
+#### **heightInPixels**
+How high the hitbox should be, in pixels. Defaults to 5, max 16 (full block)
 
 <br>
 

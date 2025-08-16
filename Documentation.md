@@ -5,7 +5,7 @@ One of Redstone Tools' biggest features is the macro system it adds. The macro s
 To add, edit, delete, disable/enable or simply inspect macros you have to open the macro menu, open the main menu (or the escape menu), and go to `Options... -> Controls... -> Macros...`, or simply run `/edit-macros`. Once you're in the macro menu you'll be able to:
 - Edit macros by clicking the `Edit` button next to the macro you want to edit.
 - Delete macros by clicking the `Remove` button to the macro you want to delete.
-- Create a new macro by pressing the `Add macro` button.
+- Create a new macro by clicking the `Add macro` button.
 
 ## The Macro Edit Screen
 Once you're editing a macro you'll have the option to change its name, keybind, and commands. You can also use advanced keybind settings by clicking its icon next the hotkey.

@@ -2,7 +2,7 @@
 One of Redstone Tools' biggest features is the macro system it adds. The macro system allows users to increase their productivity by removing the need to type commands into the chat and instead lets the user press a key to run a single or multiple commands (macros can also be triggered using a command, they don't require keybinds). Below is a guide on how to get started using macros.
 
 ## The Macro Menu
-To add, edit, delete, disable/enable or simply inspect macros you have to open the macro menu, to do this open the main menu (or the escape menu), and go to `Options... -> Controls... -> Macros...`. Once you're in the macro menu you'll be able to:
+To add, edit, delete, disable/enable or simply inspect macros you have to open the macro menu, open the main menu (or the escape menu), and go to `Options... -> Controls... -> Macros...`, or simply run `/edit-macros`. Once you're in the macro menu you'll be able to:
 - Edit macros by clicking the `Edit` button` next to the macro you want to edit.
 - Delete macros by clicking the `Remove` button to the macro you want to delete.
 - Create a new macro by pressing the `Add macro` button.
@@ -23,7 +23,7 @@ Whether or not containers should drop their items when they're broken, defaults 
 # Commands
 Redstone Tools adds a bunch of commands to improve productivity. Below is a list of the names of all commands added by Redstone Tools and what they do.
 
-## New Commands
+## Basic commands
 ### `/copystate`
 Gives you an exact copy of the block you're looking at including it's NBT data.
 
@@ -83,6 +83,26 @@ Binds the next command you run to the item you're holding.
 
 <br>
 
+### `/reach [distance]`
+Changes your default reach.
+
+#### **distance**
+The distance in blocks to reach.
+
+<br>
+
+### `/g [item] [count]`
+Shorthand for the vanilla /give.
+
+#### **item**
+The item to give.
+
+#### **item**
+The amount to give.
+
+<br>
+
+## Toggles
 ### `/airplace [showOutline=true]`
 Lets you place blocks in the air if there is no block in reach.
 
@@ -101,6 +121,16 @@ Makes the redstone dust hitboxes bigger.
 
 #### **heightInPixels**
 How high the hitbox should be, in pixels. Defaults to 5, max 16 (full block)
+
+<br>
+
+### `/clickcontainers`
+When toggled, increases the Level of Cauldrons and Composters by one when right-clicking them with an empty hand.
+
+<br>
+
+### `/autorotate`
+When toggled, automatically places rotatable blocks backwards.
 
 <br>
 

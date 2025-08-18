@@ -83,8 +83,11 @@ The container type to give you, defaults to auto meaning it'll be a barrel.
 
 <br>
 
-### `/itembind`
+### `/itembind [<reset=false>]`
 Binds the next command you run to the item you're holding.
+
+#### **reset**
+If true, will remove the currently bound item.
 
 <br>
 
@@ -108,13 +111,13 @@ The distance in blocks to set your entity reach to.
 
 <br>
 
-### `/g <item> [<count>=1]`
+### `/g <item> [<count>=1>]`
 Shorthand for the vanilla /give @s.
 
 #### **item**
 The item to give.
 
-#### **item**
+#### **count**
 The amount to give, defaults to 1.
 
 <br>
@@ -126,9 +129,6 @@ For toggles that have settings (Currently /airplace and /bigdust) their settings
 ### `/airplace`
 Lets you place blocks in the air if there is no block in reach.
 
-#### **showOutline**
-Whether or not the block outline should be shown, defaults to true.
-
 <br>
 
 ### `/autodust`
@@ -139,13 +139,10 @@ Automatically places redstone dust on colored blocks such as wool and glass that
 ### `/bigdust`
 Makes the redstone dust hitboxes bigger.
 
-#### **heightInPixels**
-How high the hitbox should be, in pixels. Defaults to 3, max 16 (full block)
-
 <br>
 
 ### `/clickcontainers`
-Increases the Level of Cauldrons and Composters by one when right-clicking them with an empty hand.
+Increases the level of cauldrons and composters by one when right-clicking them with an empty hand.
 
 <br>
 
@@ -191,7 +188,7 @@ Interprets your selection as a binary number and outputs it. First position is t
 The offset between tested blocks, defaults to 2.
 
 #### **onBlock**
-The block that represents a 1 bit, defaults to redstone_lamp[lit=true] (a lit redstone lamp).
+The block that represents a 1 bit. Otherwise, if it doesn't match, it will be a 0 bit, defaults to redstone_lamp[lit=true] (a lit redstone lamp).
 
 #### **toBase**
 The base to output the value of the binary number in, defaults to decimal.
@@ -205,11 +202,11 @@ Whether the bits are in reverse, defaults to false.
 When pressing this hotkey, will open the config menu, defaults to V,C
 
 ### Improved command suggestions
-When typing `/give @s redstblock` in chat, with this disabled it will give no suggestions (default behaviour, or "prefix matching"), but with
-this enabled it will give `redstone_block` as a suggestion (so called "fuzzy matching"), defaults to true.
+When typing "/give @s redstblock" in chat, with this disabled it will give no suggestions (default behaviour, or "prefix matching"), but with
+this enabled it will give "**redst**one_**block**" as a suggestion (so called "fuzzy matching"), defaults to true.
 
 ### /airplace showOutline
 Whether to show the block outline if airplace is enabled, defaults to true.
 
 ### /bigdust heightInPixels
-How tall the redstone dust hitbox should be if bigdust is enabled, defaults to 3.
+How tall the redstone dust hitbox should be if bigdust is enabled. Can be from 0 (flat) to 16 (full block), defaults to 3.

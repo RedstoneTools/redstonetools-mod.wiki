@@ -1,8 +1,8 @@
 # Macros
-One of Redstone Tools' biggest features is the macro system it adds. The macro system allows users to increase their productivity by removing the need to type commands into the chat and instead lets the user press a key to run a single or multiple commands (macros can also be triggered using a command, they don't require keybinds). Below is a guide on how to get started using macros.
+One of Redstone Tools' biggest features is the macro system it adds. The macro system allows users to increase their productivity by removing the need to type commands into the chat and instead lets the user press a keybind to run a list of commands (macros can also be triggered using a command, they don't require keybinds). Below is a guide on how to get started using macros.
 
 ## The Macro Menu
-To add, edit, delete, disable/enable or simply inspect macros you have to open the macro menu, open the main menu (escape), and go to `Options... -> Controls... -> Macros...`, or simply run `/edit-macros`. Once you're in the macro menu you'll be able to:
+To add, edit, delete, disable/enable or simply inspect macros you have to open the macro menu, open the main menu (escape), and go to `Options... -> Controls... -> Macros...`, use the keybind, or simply run `/edit-macros`. Once you're in the macro menu you'll be able to:
 - Edit macros by clicking the `Edit` button next to the macro you want to edit.
 - Delete macros by clicking the `Remove` button to the macro you want to delete.
 - Create a new macro by clicking the `Add macro` button.
@@ -33,18 +33,23 @@ Gives you an exact copy of the block you're looking at including it's NBT data.
 Gives you a block of the specified type with the color of the block you're looking at.
 
 #### **blockType**
-The block type.
+The block type. Can be concrete, glass, terracotta or wool.
 
 <br>
 
-### `/quicktp [<distance=50.0>] [<includeFluids=false>]`
+### `/quicktp [<distance=50.0>] [<throughFluids=false>] [<resetVelocity=true>]`
 Teleports you `distance` blocks in the direction you're looking or to the block you are looking at if it's closer.
+
+If after 10 seconds it is still calculating where you should end up, it will cancel the teleport. 
 
 #### **distance**
 The distance to teleport you in blocks, defaults to 50.0.
 
-#### **includeFluids**
-Whether to teleport to a fluid you're looking at if it's closer than `distance`, will let you teleport through fluids if set to false, defaults to false.
+#### **throughFluids**
+Whether to teleport to a fluid you're looking at if it's closer than `distance`, will let you teleport through fluids if set to true, defaults to false.
+
+#### **resetVelocity**
+Whether to reset your velocity to 0 after teleporting, defaults to true.
 
 <br>
 
@@ -74,7 +79,7 @@ Gives you a container that outputs the specified signal strength.
 The signal strength the barrel should output, defaults to 15.
 
 #### **block**
-The container type to give you, defaults to auto meaning it'll be a barrel or command block for overloaded ss.
+The container type to give you, defaults to auto meaning it'll be a barrel.
 
 <br>
 
@@ -87,23 +92,38 @@ Binds the next command you run to the item you're holding.
 Changes your default reach.
 
 #### **distance**
-The distance in blocks to reach.
+The distance in blocks to set your block and entity reach to.
+
+#### `/reach-block <distance>`
+Changes your default block reach.
+
+#### **distance**
+The distance in blocks to set your block reach to.
+
+#### `/reach-entity <distance>`
+Changes your default entity reach.
+
+#### **distance**
+The distance in blocks to set your entity reach to.
 
 <br>
 
-### `/g <item> <count>`
+### `/g <item> [<count>=1]`
 Shorthand for the vanilla /give @s.
 
 #### **item**
 The item to give.
 
 #### **item**
-The amount to give.
+The amount to give, defaults to 1.
 
 <br>
 
 ## Toggles
-### `/airplace [<showOutline=true>]`
+
+For toggles that have settings (Currently /airplace and /bigdust) their settings can be found in the config menu, accessible by pressing the `Hotkey to open menu` hotkey
+
+### `/airplace`
 Lets you place blocks in the air if there is no block in reach.
 
 #### **showOutline**
@@ -116,21 +136,21 @@ Automatically places redstone dust on colored blocks such as wool and glass that
 
 <br>
 
-### `/bigdust [<heightInPixels=3>]`
+### `/bigdust`
 Makes the redstone dust hitboxes bigger.
 
 #### **heightInPixels**
-How high the hitbox should be, in pixels. Defaults to 5, max 16 (full block)
+How high the hitbox should be, in pixels. Defaults to 3, max 16 (full block)
 
 <br>
 
 ### `/clickcontainers`
-When toggled, increases the Level of Cauldrons and Composters by one when right-clicking them with an empty hand.
+Increases the Level of Cauldrons and Composters by one when right-clicking them with an empty hand.
 
 <br>
 
 ### `/autorotate`
-When toggled, automatically places rotatable blocks backwards.
+Automatically rotates rotatable blocks by 180 degrees.
 
 <br>
 
@@ -156,7 +176,7 @@ The amount of times to stack your selection, defaults to 1.
 The direction to stack your selection in, defaults to me (the direction you're looking in).
 
 #### **offset**
-The offset between copies, defaults to 2.
+The offset between copies. 1 means 0 air gaps in between, 2 means one air gap in between, defaults to 2.
 
 <br>
 
@@ -178,3 +198,18 @@ The base to output the value of the binary number in, defaults to decimal.
 
 #### **reverseBits**
 Whether the bits are in reverse, defaults to false.
+
+## Options
+
+### Hotkey to open menu
+When pressing this hotkey, will open the config menu, defaults to V,C
+
+### Improved command suggestions
+When typing `/give @s redstblock` in chat, with this disabled it will give no suggestions (default behaviour, or "prefix matching"), but with
+this enabled it will give `redstone_block` as a suggestion (so called "fuzzy matching"), defaults to true.
+
+### /airplace showOutline
+Whether to show the block outline if airplace is enabled, defaults to true.
+
+### /bigdust heightInPixels
+How tall the redstone dust hitbox should be if bigdust is enabled, defaults to 3.

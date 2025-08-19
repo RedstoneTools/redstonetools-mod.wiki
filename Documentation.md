@@ -121,13 +121,17 @@ Changes your default reach.
 #### **distance**
 The distance in blocks to set your block and entity reach to.
 
-#### `/reach-block <distance>`
+<br>
+
+### `/reach-block <distance>`
 Changes your default block reach.
 
 #### **distance**
 The distance in blocks to set your block reach to.
 
-#### `/reach-entity <distance>`
+<br>
+
+### `/reach-entity <distance>`
 Changes your default entity reach.
 
 #### **distance**

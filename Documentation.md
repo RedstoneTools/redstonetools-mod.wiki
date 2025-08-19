@@ -29,11 +29,11 @@ When pressing this hotkey, will open the config menu, defaults to V,C
 When typing "/give @s redstblock" in chat, with this disabled it will give no suggestions (default behaviour, or "prefix matching"), but with
 this enabled it will give "**redst**one_**block**" as a suggestion (so called "fuzzy matching"), defaults to true.
 
-## /airplace showOutline
-Whether to show the block outline if airplace is enabled, defaults to true.
+## Airplace outline
+Whether to show the block outline when airplace is enabled, defaults to true.
 
-## /bigdust heightInPixels
-How tall the redstone dust hitbox should be if bigdust is enabled. Can be from 0 (flat) to 16 (full block), defaults to 3.
+## Bigdust size
+How tall the redstone dust hitbox should be when bigdust is enabled. Can be from 0 (flat) to 16 (full block), defaults to 3.
 
 <br>
 

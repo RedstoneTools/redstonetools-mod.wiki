@@ -21,9 +21,10 @@ Whether or not containers should drop their items when they're broken, defaults 
 <br>
 
 # Options
+Redstone Tools has a few configurable options. Below is a list of these options.
 
 ## Hotkey to open menu
-When pressing this hotkey, will open the config menu, defaults to V,C
+When pressing this hotkey, will open the config menu, defaults to V+C
 
 ## Improved command suggestions
 When typing "/give @s redstblock" in chat, with this disabled it will give no suggestions (default behaviour, or "prefix matching"), but with

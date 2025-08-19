@@ -20,6 +20,23 @@ Whether or not containers should drop their items when they're broken, defaults 
 
 <br>
 
+# Options
+
+## Hotkey to open menu
+When pressing this hotkey, will open the config menu, defaults to V,C
+
+## Improved command suggestions
+When typing "/give @s redstblock" in chat, with this disabled it will give no suggestions (default behaviour, or "prefix matching"), but with
+this enabled it will give "**redst**one_**block**" as a suggestion (so called "fuzzy matching"), defaults to true.
+
+## /airplace showOutline
+Whether to show the block outline if airplace is enabled, defaults to true.
+
+## /bigdust heightInPixels
+How tall the redstone dust hitbox should be if bigdust is enabled. Can be from 0 (flat) to 16 (full block), defaults to 3.
+
+<br>
+
 # Commands
 Redstone Tools adds a bunch of commands to improve productivity. Below is a list of the names of all commands added by Redstone Tools and what they do.
 
@@ -195,18 +212,3 @@ The base to output the value of the binary number in, defaults to decimal.
 
 #### **reverseBits**
 Whether the bits are in reverse, defaults to false.
-
-## Options
-
-### Hotkey to open menu
-When pressing this hotkey, will open the config menu, defaults to V,C
-
-### Improved command suggestions
-When typing "/give @s redstblock" in chat, with this disabled it will give no suggestions (default behaviour, or "prefix matching"), but with
-this enabled it will give "**redst**one_**block**" as a suggestion (so called "fuzzy matching"), defaults to true.
-
-### /airplace showOutline
-Whether to show the block outline if airplace is enabled, defaults to true.
-
-### /bigdust heightInPixels
-How tall the redstone dust hitbox should be if bigdust is enabled. Can be from 0 (flat) to 16 (full block), defaults to 3.

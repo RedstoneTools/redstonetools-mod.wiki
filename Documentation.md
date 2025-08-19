@@ -23,17 +23,23 @@ Whether or not containers should drop their items when they're broken, defaults 
 # Options
 Redstone Tools has a few configurable options. Below is a list of these options.
 
-## Hotkey to open menu
+### Hotkey to open menu
 When pressing this hotkey, will open the config menu, defaults to V+C
 
-## Improved command suggestions
+<br>
+
+### Improved command suggestions
 When typing "/give @s redstblock" in chat, with this disabled it will give no suggestions (default behaviour, or "prefix matching"), but with
 this enabled it will give "**redst**one_**block**" as a suggestion (so called "fuzzy matching"), defaults to true.
 
-## Airplace outline
+<br>
+
+### Airplace outline
 Whether to show the block outline when airplace is enabled, defaults to true.
 
-## Bigdust size
+<br>
+
+### Bigdust size
 How tall the redstone dust hitbox should be when bigdust is enabled. Can be from 0 (flat) to 16 (full block), defaults to 3.
 
 <br>

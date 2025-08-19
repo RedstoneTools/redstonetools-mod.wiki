@@ -2,7 +2,7 @@
 One of Redstone Tools' biggest features is the macro system it adds. The macro system allows users to increase their productivity by removing the need to type commands into the chat and instead lets the user press a keybind to run a list of commands (macros can also be triggered using a command, they don't require keybinds). Below is a guide on how to get started using macros.
 
 ## The Macro Menu
-To add, edit, delete, disable/enable or simply inspect macros you have to open the macro menu. To do this, open the main menu (escape), and go to `Options... -> Controls... -> Macros...`, use the keybind, or simply run `/edit-macros`. Once you're in the macro menu you'll be able to:
+To add, edit, delete, disable/enable or simply inspect macros, you have to open the macro menu. To do this, open the main menu (escape), and go to `Options... -> Controls... -> Macros...`, use the keybind, or simply run `/edit-macros`. Once you're in the macro menu you'll be able to:
 - Edit macros by clicking the `Edit` button next to the macro you want to edit.
 - Delete macros by clicking the `Remove` button to the macro you want to delete.
 - Create a new macro by clicking the `Add macro` button.

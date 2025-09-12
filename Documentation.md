@@ -23,6 +23,43 @@ Whether or not containers should drop their items when they're broken, defaults 
 # Options
 Redstone Tools has a few configurable options. Below is a list of these options.
 
+## Chat
+
+### Variable begin string
+The string that is used to denote the start of a variable
+
+<br>
+
+### Variable end string
+The string that is used to denote the end of a variable
+
+<br>
+
+### Math begin string
+The string that is used to denote the start of a math expression
+
+<br>
+
+### Math end string
+The string that is used to denote the end of a math expression
+
+<br>
+
+### First world entry
+Runs the first time you join a world/server in this session
+
+<br>
+
+### World entry
+Runs every time you join a world/server
+
+<br>
+
+### Dimension change
+Runs every time you change dimension
+
+## General
+
 ### Hotkey to open menu
 When pressing this hotkey, will open the config menu, defaults to V+C
 
@@ -41,6 +78,135 @@ Whether to show the block outline when airplace is enabled, defaults to true.
 
 ### Bigdust size
 How tall the redstone dust hitbox should be when bigdust is enabled. Can be from 0 (flat) to 16 (full block), defaults to 3.
+
+<br>
+
+# Chat
+Redstone tools adds some nifty features to the chat. This part assumes you have everything set to default.
+
+## Variables
+Variables allow for certain strings to be replaced with others.<br>
+Note that, even though the formatting in the chatbox may not always work how you'd expect, variables will **always** be inserted into commands. <br>
+Also note that variables will not work in normal chat messages.
+
+### Rules
+Given these commands have been run in order:<br>
+`/clientdata set gm gamemode`<br>
+`/clientdata set s say`<br>
+`/clientdata set var \'gm'`<br>
+`/clientdata set m turnOn`<br>
+`/clientdata set toggleMacro macro \'m'`<br>
+
+If the literal string `'gm'` is found in a command, it will get replaced by its value<br>
+`'gm' creative` -> `gamemode creative`
+
+You can escape variables by using a backslash (`\`)<br>
+`\'gm' creative` -> `'gm' creative`
+
+You can stack variables<br>
+`'var' creative` -> `gamemode creative`<br>
+
+If you make a macro M that executes `/'var' creative`, then do `/clientdata set var \'s'`, running M will execute `/say creative`[^1]. If you then do `/clientdata set var \'gm'`, running M will execute `/gamemode creative`[^2].
+
+## Math
+
+You can do math expressions<br>
+`{1 + 3}` -> `4`<br>
+It supports `+`, `-`, `*`, `/`, `^` and parentheses. Spaces don't matter
+
+You can use variables with commands<br>
+Given these commands have been run in order:<br>
+`/clientdata set x 2`<br>
+`/clientdata set y 4`<br>
+`/clientdata set addXY {\'x' + \'y'}`<br>
+
+Now, doing `/g stone 'addXY'` will give you 6 stone<br>
+If you now do `/clientdata set x 4`, running `/g stone 'addXY'` will give you 8 stone
+
+## If statements
+Say you want to put this into macros
+```java
+/print hello!
+if (condition) {
+    /print true
+} else {
+    /print false
+}
+/print whats up
+```
+You could do the following
+
+macro setConditionTrue:
+```
+/clientdata set condition macro onTrue
+```
+macro setConditionFalse:
+```
+/clientdata set condition macro onFalse
+```
+macro onTrue:
+```
+/print true
+```
+macro onFalse:
+```
+/print false
+```
+macro whatever
+```
+/print hello
+/'condition'
+/print whats up
+```
+Now, if you run /macro setTrue and then /macro whatever, it'll print
+```
+hello!
+true
+whats up
+```
+If you do /macro setFalse and then /macro whatever, it'll print
+```
+hello!
+false
+whats up
+```
+
+You can do else if too
+```java
+if (condition1) {
+    /print condition is true
+} else if (condition2) {
+    /print condition2 is true
+} else {
+    /print both are false
+}
+```
+By just rewriting it a bit
+```java
+if (condition1) {
+    /print condition1 is true
+} else {
+    if (condition2) {
+        /print condition2 is true
+    } else {
+        /print both are false
+    }
+}
+```
+Or just if too
+```java
+if (condition1) {
+    /print condition is true
+}
+```
+By rewriting it again
+```java
+if (condition1) {
+    /print condition is true
+} else {
+    
+}
+```
 
 <br>
 
@@ -107,7 +273,7 @@ The container type to give you, defaults to auto meaning it'll be a barrel.
 
 <br>
 
-### `/itembind [<reset=false>]`
+### `/itembind [<reset>]`
 Binds the next command you run to the item you're holding.
 
 #### **reset**
@@ -115,7 +281,7 @@ If true, will remove the currently bound item.
 
 <br>
 
-### `/reach <distance>`
+### `/reach <block|entity|reset> <distance>`
 Changes your default reach.
 
 #### **distance**
@@ -123,23 +289,7 @@ The distance in blocks to set your block and entity reach to.
 
 <br>
 
-### `/reach-block <distance>`
-Changes your default block reach.
-
-#### **distance**
-The distance in blocks to set your block reach to.
-
-<br>
-
-### `/reach-entity <distance>`
-Changes your default entity reach.
-
-#### **distance**
-The distance in blocks to set your entity reach to.
-
-<br>
-
-### `/g <item> [<count>=1>]`
+### `/g <item> [<count=1>]`
 Shorthand for the vanilla /give @s.
 
 #### **item**
@@ -150,9 +300,33 @@ The amount to give, defaults to 1.
 
 <br>
 
+### `/rst`
+Opens the settings menu.
+
+<br>
+
+### `/print <text>`
+Prints something to the chat.
+
+#### **text**
+What to print
+
+<br>
+
+### `/clientdata <set|delete> <name> <value>`
+See [variables](#variables)
+
+#### **name**
+The variable of the name.
+
+#### **value**
+What to set the variable to.
+
+<br>
+
 ## Toggles
 
-For toggles that have settings (Currently /airplace and /bigdust) their settings can be found in the config menu, accessible by pressing the `Hotkey to open menu` hotkey
+For toggles that have settings (Currently `/airplace` and `/bigdust`) their settings can be found in the config menu, accessible by pressing the `Hotkey to open menu` hotkey
 
 ### `/airplace`
 Lets you place blocks in the air if there is no block in reach.
@@ -223,3 +397,6 @@ The base to output the value of the binary number in, defaults to decimal.
 
 #### **reverseBits**
 Whether the bits are in reverse, defaults to false.
+
+[^1]: `/'var' creative` -> `/'s' creative` -> `/print creative`
+[^2]: `/'var' creative` -> `/'gm' creative` -> `/gamemode creative`

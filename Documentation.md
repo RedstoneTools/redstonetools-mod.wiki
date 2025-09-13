@@ -6,6 +6,7 @@ To add, edit, delete, disable/enable or simply inspect macros, you have to open 
 - Edit macros by clicking the `Edit` button next to the macro you want to edit.
 - Delete macros by clicking the `Remove` button to the macro you want to delete.
 - Create a new macro by clicking the `Add macro` button.
+- Drag and drop a .txt file to add the contents of the .txt file as a new macro
 
 ## The Macro Edit Screen
 Once you're editing a macro you'll have the option to change its name, keybind, and commands. You can also use advanced keybind settings by clicking its icon next the hotkey.

@@ -314,6 +314,14 @@ Opens the settings menu.
 
 <br>
 
+### `/component [<target>]`
+Shows the item components of the item in your main hand.
+
+#### **target**
+Whose main hand to use.
+
+<br>
+
 ### `/print <text>`
 Prints something to the chat.
 

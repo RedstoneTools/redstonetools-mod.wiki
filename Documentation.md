@@ -382,7 +382,7 @@ If set will only color the blocks with this color. For example, if `onlyColor` i
 
 <br>
 
-### `//rstack [<count=1>] [<direction=me>] [<offset=2>]`
+### `//rstack [<count=1>] [<direction=me>] [<offset=2>] [<moveSelection=false>]`
 Stacks your selection with a custom distance.
 
 #### **count**
@@ -393,6 +393,9 @@ The direction to stack your selection in, defaults to me (the direction you're l
 
 #### **offset**
 The offset between copies. 1 means 0 air gaps in between, 2 means one air gap in between, defaults to 2.
+
+#### **moveSelection**
+Whether or not to move the selection to the last pasted position.
 
 <br>
 

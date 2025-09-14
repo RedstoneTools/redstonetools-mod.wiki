@@ -244,14 +244,15 @@ Whether to reset your velocity to 0 after teleporting, defaults to true.
 
 <br>
 
-### `/m <macro>`
+### `/macro <macro>`
 Runs a macro.
 
 #### **macro**
 The name of the macro to run.
+
 <br>
 
-### `/macro <macro>`
+### `/m <macro>`
 Runs a macro.
 
 #### **macro**

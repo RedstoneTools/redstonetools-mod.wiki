@@ -9,7 +9,7 @@ To add, edit, delete, disable/enable or simply inspect macros, you have to open 
 - Drag and drop a .txt file to add the contents of the .txt file as a new macro
 
 ## The Macro Edit Screen
-Once you're editing a macro you'll have the option to change its name, keybind, and commands. You can also use advanced keybind settings by clicking its icon next the hotkey.
+Once you're editing a macro you'll have the option to change its name, keybind, commands, and its muted and enabled status. You can also use advanced keybind settings by clicking its icon next the hotkey.
 
 <br>
 
@@ -79,6 +79,31 @@ Whether to show the block outline when airplace is enabled, defaults to true.
 
 ### Bigdust size
 How tall the redstone dust hitbox should be when bigdust is enabled. Can be from 0 (flat) to 16 (full block), defaults to 3.
+
+## Toggles
+
+### Airplace
+Whether or not to enable Airplace. Triggering the hotkey will toggle Airplace.
+
+<br>
+
+### Autodust
+Whether or not to enable Autodust. Triggering the hotkey will toggle Autodust.
+
+<br>
+
+### Autorotate
+Whether or not to enable Autorotate. Triggering the hotkey will toggle Autorotate.
+
+<br>
+
+### Bigdust
+Whether or not to enable Bigdust. Triggering the hotkey will toggle Bigdust.
+
+<br>
+
+### Clickcontainers
+Whether or not to enable Clickcontainers. Triggering the hotkey will toggle Clickcontainers.
 
 <br>
 
@@ -215,20 +240,54 @@ if (condition1) {
 Redstone Tools adds a bunch of commands to improve productivity. Below is a list of the names of all commands added by Redstone Tools and what they do.
 
 ## Basic commands
-### `/copystate`
-Gives you an exact copy of the block you're looking at including it's NBT data.
+
+### `/print <text>`
+Client side - Since v3.1.0<br>
+Prints something to the chat.
+
+#### **text**
+What to print
 
 <br>
 
-### `/colored [<blockType=wool>]`
-Gives you a block of the specified type with the color of the block you're looking at.
+### `/clientdata <set|delete> <name> <value>`
+Client side - Since v3.1.0<br>
+See [variables](#variables)
 
-#### **blockType**
-The block type. Can be concrete, glass, terracotta or wool.
+#### **name**
+The variable of the name.
+
+#### **value**
+What to set the variable to.
+
+<br>
+
+### `/macro <macro>`
+Client side<br>
+Runs a macro.
+
+#### **macro**
+The name of the macro to run.
+
+<br>
+
+### `/m <macro>`
+Client side - Since v3.1.0<br>
+Runs a macro.
+
+#### **macro**
+The name of the macro to run.
+
+<br>
+
+### `/rst`
+Client side - Since v3.1.0<br>
+Opens the settings menu.
 
 <br>
 
 ### `/quicktp [<distance=50.0>] [<throughFluids=false>] [<resetVelocity=true>]`
+Server and client side<br>
 Teleports you `distance` blocks in the direction you're looking or to the block you are looking at if it's closer.
 
 If after 10 seconds it is still calculating where you should end up, it will cancel the teleport. 
@@ -239,28 +298,13 @@ The distance to teleport you in blocks, defaults to 50.0.
 #### **throughFluids**
 Whether to teleport to a fluid you're looking at if it's closer than `distance`, will let you teleport through fluids if set to true, defaults to false.
 
-#### **resetVelocity**
+#### **resetVelocity** - Since v3.0.0
 Whether to reset your velocity to 0 after teleporting, defaults to true.
 
 <br>
 
-### `/macro <macro>`
-Runs a macro.
-
-#### **macro**
-The name of the macro to run.
-
-<br>
-
-### `/m <macro>`
-Runs a macro.
-
-#### **macro**
-The name of the macro to run.
-
-<br>
-
 ### `/base <number> <toBase>`
+Server and client side<br>
 Converts a number to a different base and outputs it.
 
 #### **number**
@@ -271,7 +315,44 @@ The base to convert `number` to, e.g. 10.
 
 <br>
 
+### `/reach <block|entity|reset> <distance>`
+Server and client side - Since v3.0.0<br>
+Changes your default reach.
+
+#### **distance**
+The distance in blocks to set your block and entity reach to.
+
+<br>
+
+### `/g <item> [<count=1>]`
+Server and client side - Since v3.0.0<br>
+Shorthand for the vanilla /give @s.
+
+#### **item**
+The item to give.
+
+#### **count**
+The amount to give, defaults to 1.
+
+<br>
+
+### `/copystate`
+Server side<br>
+Gives you an exact copy of the block you're looking at including it's NBT data.
+
+<br>
+
+### `/colored [<blockType=wool>]`
+Server side<br>
+Gives you a block of the specified type with the color of the block you're looking at.
+
+#### **blockType**
+The block type. Can be concrete, glass, terracotta or wool.
+
+<br>
+
 ### `/ssb [<signalStrength=15>] [<block=auto>]`
+Server side<br>
 Gives you a container that outputs the specified signal strength.
 
 #### **signalStrength**
@@ -283,6 +364,7 @@ The container type to give you, defaults to auto meaning it'll be a barrel.
 <br>
 
 ### `/itembind [<reset>]`
+Server side<br>
 Binds the next command you run to the item you're holding.
 
 #### **reset**
@@ -290,54 +372,12 @@ If true, will remove the currently bound item.
 
 <br>
 
-### `/reach <block|entity|reset> <distance>`
-Changes your default reach.
-
-#### **distance**
-The distance in blocks to set your block and entity reach to.
-
-<br>
-
-### `/g <item> [<count=1>]`
-Shorthand for the vanilla /give @s.
-
-#### **item**
-The item to give.
-
-#### **count**
-The amount to give, defaults to 1.
-
-<br>
-
-### `/rst`
-Opens the settings menu.
-
-<br>
-
 ### `/component [<target>]`
+Server side - Since v3.1.0<br>
 Shows the item components of the item in your main hand.
 
 #### **target**
 Whose main hand to use.
-
-<br>
-
-### `/print <text>`
-Prints something to the chat.
-
-#### **text**
-What to print
-
-<br>
-
-### `/clientdata <set|delete> <name> <value>`
-See [variables](#variables)
-
-#### **name**
-The variable of the name.
-
-#### **value**
-What to set the variable to.
 
 <br>
 
@@ -346,32 +386,38 @@ What to set the variable to.
 For toggles that have settings (Currently `/airplace` and `/bigdust`) their settings can be found in the config menu, accessible by pressing the `Hotkey to open menu` hotkey
 
 ### `/airplace`
+Client side<br>
 Lets you place blocks in the air if there is no block in reach.
 
 <br>
 
-### `/autodust`
-Automatically places redstone dust on colored blocks such as wool and glass that you place.
-
-<br>
-
 ### `/bigdust`
+Client side<br>
 Makes the redstone dust hitboxes bigger.
 
 <br>
 
-### `/clickcontainers`
-Increases the level of cauldrons and composters by one when right-clicking them with an empty hand.
+### `/autodust`
+Server side<br>
+Automatically places redstone dust on colored blocks such as wool and glass that you place.
 
 <br>
 
 ### `/autorotate`
+Server side<br>
 Automatically rotates rotatable blocks by 180 degrees.
+
+<br>
+
+### `/clickcontainers`
+Server side - Since v3.0.0<br>
+Increases the level of cauldrons and composters by one when right-clicking them with an empty hand.
 
 <br>
 
 ## WorldEdit Extensions
 ### `//colorcode <color> [<onlyColor=all>]`
+Server side<br>
 Converts all colored blocks such as wool and glass in your selection to the given color.
 
 #### **color**
@@ -383,6 +429,7 @@ If set will only color the blocks with this color. For example, if `onlyColor` i
 <br>
 
 ### `//rstack [<count=1>] [<direction=me>] [<offset=2>] [<moveSelection=false>]`
+Server side<br>
 Stacks your selection with a custom distance.
 
 #### **count**
@@ -394,16 +441,18 @@ The direction to stack your selection in, defaults to me (the direction you're l
 #### **offset**
 The offset between copies. 1 means 0 air gaps in between, 2 means one air gap in between, defaults to 2.
 
-#### **moveSelection**
+#### **moveSelection** - Since v3.1.0
 Whether or not to move the selection to the last pasted position.
 
 <br>
 
 ### `//minsel`
+Server side<br>
 Minimizes your selection by removing surrounding layers consisting of only air. Note that this might not work with some selection visualisers like //drawsel.
 <br>
 
 ### `//read [<offset=2>] [<onBlock=redstone_lamp[lit=true]>] [<toBase=10>] [<reverseBits=false>]`
+Server side<br>
 Interprets your selection as a binary number and outputs it. First position is the MSB.
 
 #### **offset**

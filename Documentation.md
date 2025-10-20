@@ -1,3 +1,9 @@
+# Usage
+1. Download fabric (See [this](https://docs.fabricmc.net/players/installing-fabric) for instructions)
+2. Download the mod from [the releases page](https://github.com/RedstoneTools/redstonetools-mod/releases) or from [modrinth](https://modrinth.com/mod/redstone-tools)
+3. Download [Fabric API](https://modrinth.com/mod/fabric-api) and [MaLiLib](https://modrinth.com/mod/malilib) (If you are installing this on a server you don't need MaLiLib)
+4. Put the downloaded mods in your mods folder
+
 # Macros
 One of Redstone Tools' biggest features is the macro system it adds. The macro system allows users to increase their productivity by allowing users to press a keybind to quickly run a command or list of commands. Below is a guide on how to get started using macros.
 

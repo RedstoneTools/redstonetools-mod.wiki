@@ -1,7 +1,7 @@
 # Usage
 1. Download fabric (See [this](https://docs.fabricmc.net/players/installing-fabric) for instructions)
 2. Download the mod from [the releases page](https://github.com/RedstoneTools/redstonetools-mod/releases) or from [modrinth](https://modrinth.com/mod/redstone-tools)
-3. Download [Fabric API](https://modrinth.com/mod/fabric-api) and [MaLiLib](https://modrinth.com/mod/malilib) (If you are installing this on a server you don't need MaLiLib)
+3. Download [Fabric API](https://modrinth.com/mod/fabric-api), [MaLiLib](https://modrinth.com/mod/malilib) and [MaLiLib API](https://modrinth.com/mod/malilib-api) (If you are installing this on a server you don't need MaLiLib/MaLiLib API)
 4. Put the downloaded mods in your mods folder
 
 # Macros

@@ -25,6 +25,8 @@ Redstone Tools adds gamerules to help users configure their worlds just the way 
 ### `doContainerDrops`
 Whether or not containers should drop their items when they're broken, defaults to true.
 
+Note: on 1.21.11 and above its `redstonetools:do_container_drops`
+
 <br>
 
 # Options

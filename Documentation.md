@@ -389,6 +389,29 @@ Whose main hand to use.
 
 <br>
 
+### `/pin <add|remove|list|turn|pulse|toggle>`
+Server side - Since v4.0.0<br>
+
+- `/pin add <name>` lets you click a lever to add it as an input pin that you can toggle with commands
+- `/pin remove <name>` removes the pin but does not remove the lever
+- `/pin list` lists your pins
+- `/pin turn on|off <name>` turns the pin's lever on or off
+- `/pin pulse on|off <name> <ticks>` pulses a pin, ie changes its state to the wanted one for `<ticks>` amount of
+  redstone ticks and after that flips the state back
+- `/pin toggle <name>` toggles a pin's state
+
+<br>
+
+### `/slab [<type>]`
+Server side - Since v4.0.0<br>
+
+Gives the player an upside-down slab of specified type
+
+#### **type**
+Slab type to give an upside-down slab of, defaults to the type of slab that is in your hand, or otherwise smooth stone
+
+<br>
+
 ## Toggles
 
 For toggles that have settings (Currently `/airplace` and `/bigdust`) their settings can be found in the config menu, accessible by pressing the `Hotkey to open menu` hotkey
@@ -474,6 +497,43 @@ The base to output the value of the binary number in, defaults to decimal.
 
 #### **reverseBits**
 Whether the bits are in reverse, defaults to false.
+
+### `//that [<mask>] [<-d|-dd|-ddd>]`
+Server side - Since v4.0.0<br>
+Selects the build you're looking at. More specifically, it tries to select the smallest cuboid containing all connected blocks (according to mask) starting from whatever block you're looking at.
+
+The diagonal connectivity check flags may change in the future. Each level includes the previous ones.
+
+#### **mask**
+WorldEdit mask to use, defaults to `#existing`
+
+### `//find <mask>`
+Server side - Since v4.0.0<br>
+Search the selected region for a specific WorldEdit material mask.
+
+#### **mask**
+WorldEdit mask to use
+
+### `//signsearch [regex]`
+Server side - Since v4.0.0<br>
+Search a selected region for signs that match a provided regex.
+
+#### **regex**
+Regex to search for
+
+### `//selstack <push|pop|clear|show>`
+Server side - Since v4.0.0<br>
+
+- `//selstack push` pushes your selection points onto a stack (and clears your current selection)
+- `//selstack pop` clears your selection and restores a previous one from the stack
+- `//selstack clear` clears the stack itself
+- `//selstack show` shows you what's on the stack
+  To be clear, `//selstack` never changes any blocks, it only operates on your selection just like the selection wand or
+  `//pos1` and `//pos2` do.
+
+# WorldEdit helper
+
+This gives you a scoreboard containing your selection's corners, volume and dimensions.
 
 [^1]: `/'var' creative` -> `/'s' creative` -> `/print creative`
 [^2]: `/'var' creative` -> `/'gm' creative` -> `/gamemode creative`
